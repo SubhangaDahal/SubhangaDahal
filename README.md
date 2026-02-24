@@ -5,7 +5,7 @@
 </div>
 
 ## 🚀 About Me
-I'm a student passionate about programming and building things from scratch. I believe in learning the right tools from day one – that's why I'm starting Git and building my portfolio as I learn.
+I'm a student passionate about programming and building things from scratch. I believe in learning the right tools from day one that's why I'm starting Git and building my portfolio as I learn.
 
 - 🔭 **Currently building:** A Notes App since default notes app arent enough
 - 🌱 **Learning:** C++, Python, Vim
