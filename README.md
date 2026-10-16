@@ -1,14 +1,14 @@
 # 👋 Hi, I'm Subhanga
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8F33DF&width=435&lines=;Learning+C%2B%2B,+Python+and+Vim;Building+my+portfolio+from+scratch" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8F33DF&width=435&lines=;Learning+C%2B%2B,+Python;Building+my+portfolio+from+scratch" alt="Typing SVG" />
 </div>
 
 ## 🚀 About Me
 I'm a student passionate about programming and building things from scratch. I believe in learning the right tools from day one that's why I'm starting Git and building my portfolio as I learn.
 
-- 🔭 **Currently building:** A Notes App since default notes app arent enough
-- 🌱 **Learning:** C++, Python, Vim
+- 🔭 **Currently building:** Fine Tuning my DSA skills.
+- 🌱 **Learning:** C++, Python
 
 ## 🛠️ My Toolkit
 
@@ -17,7 +17,6 @@ I'm a student passionate about programming and building things from scratch. I b
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### Editors & Tools
-![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
